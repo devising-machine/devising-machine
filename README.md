@@ -1,4 +1,4 @@
-# `Devising-Machine`
+# Devising-Machine
 A machine that devises plans.
 
 In order to launch it from the command line or as a Python subprocess:
